@@ -25,7 +25,10 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
+<img width="656" height="487" alt="Screenshot (185)" src="https://github.com/user-attachments/assets/04431e46-b995-4649-b12f-525e46779104" />
 
 ## Output
+<img width="708" height="370" alt="image" src="https://github.com/user-attachments/assets/33d72c47-eaff-4813-b78d-2b708a3c5e3c" />
 
 ## Result
+Hence the program and output is obtained
